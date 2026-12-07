@@ -1945,6 +1945,11 @@ This is done by installing the [[https://github.com/wslutilities/wslu][wslu]] on
 #+begin_src elisp
 (setq ignored-local-variable-values '((eval setq org-export-initial-scope 'subtree)))
 #+end_src
+** exec-path-from-shell
+#+begin_src elisp
+(use-package! exec-path-from-shell
+  :config (exec-path-from-shell-initialize))
+#+end_src
 
 * Works Cited
 

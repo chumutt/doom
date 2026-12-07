@@ -201,3 +201,4 @@
 (package! eglot)
 (package! djvu)
 (package! dired-duplicates)
+(package! exec-path-from-shell)
